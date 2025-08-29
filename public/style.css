@@ -1,0 +1,25 @@
+h1 {
+  font-weight: lighter;
+  font-style: italic;
+}
+
+body {
+  padding: 10px;
+}
+
+.dark {
+  background-color: #222222; 
+  color: #ffffff;
+  header {
+    text-transform: uppercase;
+    word-spacing: 10px;
+    a {
+      color: #ffffff;
+    }
+  }
+}
+
+.main {
+  background-color: #ffffff;
+  color: #222222;
+}
